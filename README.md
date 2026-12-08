@@ -18,7 +18,7 @@ Driven by logic and structure, I build software with C# and the .NET ecosystem, 
 
 |     |                                                                                     |
 | --- | ----------------------------------------------------------------------------------- |
-| 💼  | **3D C# Developer (Trainee)** — AMC Bridge · *2026 – present*                       |
+| 💼  | **Junior Software Developer** — AMC Bridge · *2026 – present*                       |
 | 🛠️ | **.NET / Angular Developer (Internship)** — SoftServe Academy · *Apr – Jun 2026*    |
 | 🌍  | **Erasmus+ Exchange Student** — University of Tübingen, Germany · *2025*            |
 | 🏛️ | **BSc Computer Science** — Ivan Franko National University of Lviv · *2022 – 2026*  |
