@@ -8,7 +8,7 @@ Driven by logic and structure, I build software with C# and the .NET ecosystem, 
 
 <br>
 
-**🌐 [View my CV / Portfolio](https://stepan-redka.github.io/stepan-redka/)**
+**🌐 [View my CV / Portfolio](https://stepan-redka.github.io/stepan-redka/)** · **💼 [Work profile on GitHub](https://github.com/sredka-amc)**
 
 </div>
 
