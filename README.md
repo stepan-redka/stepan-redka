@@ -34,7 +34,11 @@ Driven by logic and structure, I build software with C# and the .NET ecosystem, 
 
 ---
 
-### 🚀 What I'm building
+### 🚀 What I do
+
+I work on engineering software at AMC Bridge, building 3D application features in C# and .NET. Outside work I focus on backend development and side projects with .NET and Angular.
+
+**Side projects**
 
 * **AI-Powered Knowledge Base** — local RAG system (Semantic Kernel, Ollama, Qdrant)
 * **Pulse** — API metrics monitoring platform (ASP.NET Core, Angular, Dapper)
@@ -45,21 +49,9 @@ Driven by logic and structure, I build software with C# and the .NET ecosystem, 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" />
-</p>
-
-<p align="center">
   <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" />
   <img height="170" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
-
-<p align="center">
-  <img height="170" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" />
-  <img height="170" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" />
-</p>
-
-
-
 
 ---
 
