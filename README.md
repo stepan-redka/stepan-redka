@@ -36,7 +36,7 @@ Driven by logic and structure, I build software with C# and the .NET ecosystem, 
 
 ### 🚀 What I do
 
-I work on engineering software at AMC Bridge, building 3D application features in C# and .NET. Outside work I focus on backend development and side projects with .NET and Angular.
+I work on engineering software at AMC Bridge, building 3D application features in C# and .NET. Outside work I focus on backend development and side projects with .NET and JS.
 
 **Side projects**
 
